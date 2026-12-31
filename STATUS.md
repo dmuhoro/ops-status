@@ -1,10 +1,10 @@
 # Ops Chamber — Status Dashboard
 
-Generated: `2026-12-31T09:36:22Z` · PUBLIC (sanitized) · truthful, read-only, sanitized.
+Generated: `2026-12-31T09:39:07Z` · PUBLIC (sanitized) · truthful, read-only, sanitized.
 
 ## What is happening
 
-- **Release**: `integration/daily-n8n-e2e` @ `9888541`, latest tag `v1.8.0` (12 commits ahead, tree clean).
+- **Release**: `integration/daily-n8n-e2e` @ `6e0f484`, latest tag `v1.8.0` (13 commits ahead, tree clean).
 - **Gates**: `./scripts/verify-all.sh` = **GREEN** (chamber gates + diff check).
 - **Runtime**: n8n health `ok`, container `running`, email bridge `running`, Tailscale serve `tailnet-only`.
 - **Active n8n schedules**:
