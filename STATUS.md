@@ -1,10 +1,10 @@
 # Ops Chamber — Status Dashboard
 
-Generated: `2026-12-30T16:03:21Z` · PUBLIC (sanitized) · truthful, read-only, sanitized.
+Generated: `2026-12-31T09:36:22Z` · PUBLIC (sanitized) · truthful, read-only, sanitized.
 
 ## What is happening
 
-- **Release**: `integration/daily-n8n-e2e` @ `155782b`, latest tag `v1.8.0` (7 commits ahead, tree clean).
+- **Release**: `integration/daily-n8n-e2e` @ `9888541`, latest tag `v1.8.0` (12 commits ahead, tree clean).
 - **Gates**: `./scripts/verify-all.sh` = **GREEN** (chamber gates + diff check).
 - **Runtime**: n8n health `ok`, container `running`, email bridge `running`, Tailscale serve `tailnet-only`.
 - **Active n8n schedules**:
@@ -17,9 +17,10 @@ Generated: `2026-12-30T16:03:21Z` · PUBLIC (sanitized) · truthful, read-only, 
 
 ## What must be done
 
-- [ ] 5 inactive legacy n8n workflows remain — delete by explicit ID in the n8n UI (CLI 1.109.2 has no delete:workflow).
+- [ ] 5 inactive legacy n8n workflows remain — clean up with scripts/n8n-delete-legacy-local.sh (dry-run first; --execute is Daniel-approved on the host only; live cleanup has NOT happened yet).
 - [ ] Verified income is honest zero — real named receipts must be recorded through revenue CLIs by Daniel.
-- [ ] W7.5 real operating loop, content pipeline and Jarvis v0 are planned, not started (see sprints/).
+- [ ] scripts/recap-cli.py, scripts/content-drafts.py and scripts/jarvis.py are implemented and locally proven; live recap/plan waits on Daniel's goals/2027-milestones.md, drafts need human review/publish, live n8n cleanup awaits Daniel's host run.
+- [ ] goals/2027-milestones.md is missing (owner: Daniel) — recap/plan refuse until he defines it.
 
 ## Honest limits
 
